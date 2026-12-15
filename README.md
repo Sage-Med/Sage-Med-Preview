@@ -189,14 +189,14 @@ Sage-Med-Preview supports medical AI research and development, including medical
 If you find Sage-Med-Preview useful in your research, please consider citing our paper:
 
 ```bibtex
-@misc{sagemed2026,
-    title={Sage-Med: Scaling Medical Multimodal Intelligence},
-    author={{Med Team} and Hu, Ming and Tang, Cheng and Li, Wei and others},
-    year={2026},
-    eprint={2611.34575},
-    archivePrefix={arXiv},
-    primaryClass={cs.CV},
-    url={https://arxiv.org/abs/2611.34575}
+@misc{hu2026sagemed,
+  title        = {{Sage-Med}: Scaling Medical Multimodal Intelligence},
+  author       = {Hu, Ming and Tang, Cheng and Li, Wei and
+                  Li, Rongbin and Tang, Feilong and others},
+  year         = {2026},
+  howpublished = {arXiv:2611.34575},
+  doi          = {10.48550/arXiv.2611.34575},
+  url          = {https://arxiv.org/abs/2611.34575}
 }
 ```
 
